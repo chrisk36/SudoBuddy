@@ -1,0 +1,51 @@
+############################
+# PlatformIO / VS Code
+############################
+.pio/
+.vscode/
+
+############################
+# ESP-IDF build artifacts
+############################
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.*.old
+
+############################
+# Managed / downloaded components
+############################
+managed_components/
+components/esp32_camera/build/
+components/**/build/
+
+############################
+# TensorFlow / build caches
+############################
+esp-tflite-micro/**/build/
+**/*.o
+**/*.a
+**/*.elf
+**/*.bin
+**/*.map
+
+############################
+# Test data / tools (not runtime code)
+############################
+test_data/
+tools/
+
+############################
+# Python / OS junk
+############################
+__pycache__/
+*.pyc
+.DS_Store
+
+############################
+# Logs
+############################
+*.log
+
+
+esp-tflite-micro/
